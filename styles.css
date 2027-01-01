@@ -133,6 +133,22 @@ nav a {
   padding-block: clamp(4rem, 9vw, 7.5rem) clamp(4rem, 8.5vw, 7rem);
 }
 
+.intro-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(11rem, 23vw, 17.5rem);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.intro-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
 h1, h2 {
   font-weight: 550;
   letter-spacing: -0.045em;
@@ -283,8 +299,14 @@ h3 {
 }
 
 @media (max-width: 46rem) {
+  .intro-inner,
   .section-inner {
     grid-template-columns: 1fr;
+  }
+
+  .intro-portrait {
+    grid-row: 1;
+    width: clamp(7rem, 25vw, 11rem);
   }
 }
 
