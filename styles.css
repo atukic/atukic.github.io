@@ -243,6 +243,24 @@ h2 {
   text-wrap: balance;
 }
 
+.research-gallery {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1.6vw, 1rem);
+  margin-top: clamp(0.5rem, 2vw, 1.5rem);
+  padding: 0;
+  list-style: none;
+}
+
+.research-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
 h3 {
   color: var(--ink);
   font-size: 1rem;
@@ -315,5 +333,9 @@ h3 {
   .header-inner {
     flex-direction: column;
     align-items: start;
+  }
+
+  .research-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
