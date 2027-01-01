@@ -282,8 +282,14 @@ h2 {
   transform: translate(-60%, -38.5%);
 }
 
-.research-gallery .beamline-photo {
-  object-position: center 39%;
+.beamline-photo {
+  background: var(--mist);
+}
+
+.beamline-photo img {
+  width: 84%;
+  margin-inline: auto;
+  object-position: center 40%;
 }
 
 h3 {
