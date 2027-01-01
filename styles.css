@@ -140,6 +140,11 @@ nav a {
   gap: clamp(1.5rem, 5vw, 4rem);
 }
 
+.intro-portrait,
+.research-gallery img {
+  border: 3px solid #d46a62;
+}
+
 .intro-portrait {
   display: block;
   width: 100%;
@@ -147,7 +152,6 @@ nav a {
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 50%;
-  border: 3px solid #d46a62;
 }
 
 h1, h2 {
