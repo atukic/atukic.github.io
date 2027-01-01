@@ -141,7 +141,7 @@ nav a {
 }
 
 .intro-portrait,
-.research-gallery li {
+.photo-grid li {
   border: 3px solid #d46a62;
 }
 
@@ -226,7 +226,7 @@ h2 {
   text-wrap: balance;
 }
 
-#research h2, #publications h2 {
+#research h2, #publications h2, #outside-the-lab h2 {
   color: var(--accent);
 }
 
@@ -247,7 +247,7 @@ h2 {
   text-wrap: balance;
 }
 
-.research-gallery {
+.photo-grid {
   display: grid;
   grid-column: 1 / -1;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -257,12 +257,12 @@ h2 {
   list-style: none;
 }
 
-.research-gallery li {
+.photo-grid li {
   aspect-ratio: 4 / 3;
   overflow: hidden;
 }
 
-.research-gallery img {
+.photo-grid img {
   display: block;
   width: 100%;
   height: 100%;
@@ -290,6 +290,10 @@ h2 {
   width: 84%;
   margin-inline: auto;
   object-position: center 40%;
+}
+
+.outside-gallery li {
+  aspect-ratio: 4 / 5;
 }
 
 h3 {
@@ -366,7 +370,7 @@ h3 {
     align-items: start;
   }
 
-  .research-gallery {
+  .photo-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
