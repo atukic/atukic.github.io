@@ -141,7 +141,7 @@ nav a {
 }
 
 .intro-portrait,
-.research-gallery img {
+.research-gallery li {
   border: 3px solid #d46a62;
 }
 
@@ -257,12 +257,33 @@ h2 {
   list-style: none;
 }
 
+.research-gallery li {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
 .research-gallery img {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   object-fit: cover;
+}
+
+.anvil-photo {
+  position: relative;
+}
+
+.research-gallery .anvil-photo img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 130%;
+  height: auto;
+  transform: translate(-60%, -38.5%);
+}
+
+.research-gallery .beamline-photo {
+  object-position: center 39%;
 }
 
 h3 {
